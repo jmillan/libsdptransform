@@ -2,7 +2,6 @@ cmake_minimum_required(VERSION 3.14)
 
 project(sdptransform VERSION 1.2.10)
 
-# For CMake >= 3.1.
 set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
